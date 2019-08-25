@@ -12,6 +12,5 @@
 1. Install packages for Pandas, JupyterLab, Nodejs, npm, and plotly
    * On the `DIVA` environment, click the arrow [ `▶` ], then click `Open Terminal`
    * > `conda install pandas jupyterlab "nodejs<10"`
-   * > `npm install npm`
    * > `conda install plotly`
    * > `jupyter labextension install @jupyterlab/plotly-extension`
