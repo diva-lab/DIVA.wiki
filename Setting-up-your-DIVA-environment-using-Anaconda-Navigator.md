@@ -9,8 +9,13 @@
    * Select (check) the box for `Python` (select the option for `3.7` version) 
    * Select (check) the box for `R` (select `r` as the distribution)([MRO packages are **no longer being updated** as of 2019](https://docs.anaconda.com/anaconda/user-guide/tasks/using-mro/))
    * Click `Create`, and let it build (takes a few minutes)
-1. Install packages for Pandas, JupyterLab, Nodejs, npm, and plotly
+1. Install packages for Pandas, JupyterLab, Nodejs, npm, and plotly -- and also the JupyterLab extension for plotly
    * On the `DIVA` environment, click the arrow [ `▶` ], then click `Open Terminal`
    * > `conda install pandas jupyterlab "nodejs<10"`
    * > `conda install plotly`
    * > `jupyter labextension install @jupyterlab/plotly-extension`
+1. Ensure a compliant browser opens by default for JupyterLab (I use Google Chrome... it works very well)
+   * > `jupyter notebook --generate-config` (take note of where the configuation file gets stored)
+   * Find and open the 'jupyter_notebook_config.py' in the newly generated .jupyter directory 
+   * Change line ~99 to tell Jupyter to open by default in Chrome (or another compliant browser of choice) 
+      * > ~~#~~ (un-comment line 99) `c.NotebookApp.browser = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s'` <-- replace with the path (on your computer) to your browser of choice
