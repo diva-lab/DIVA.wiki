@@ -1,7 +1,7 @@
 Welcome to the DIVA wiki!
 
 ## Getting Started with Anaconda/Miniconda
-1. Download, install **either** Anaconda or Miniconda .exe (but not both, as that may cause confusion and trouble)
+1. Download, install **either** Anaconda or Miniconda (but not both, as that may cause confusion and trouble)
   * (hint: for all links on GitHub, you can press CTRL + click to open in a new tab)
   * https://www.anaconda.com/download/ 
   * https://conda.io/miniconda.html
