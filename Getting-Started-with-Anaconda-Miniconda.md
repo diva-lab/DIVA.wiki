@@ -1,9 +1,9 @@
 ### Getting Started with Anaconda/Miniconda
 1. Download, install **either** Anaconda or Miniconda (but not both, as that may cause confusion and trouble)
-  * (hint: for all links on GitHub, you can press CTRL + click to open in a new tab)
-  * https://www.anaconda.com/download/ 
-  * https://conda.io/miniconda.html
-  * Notes: 
+   * (hint: for all links on GitHub, you can press CTRL + click to open in a new tab)
+   * https://www.anaconda.com/download/ 
+   * https://conda.io/miniconda.html
+   * Notes: 
       * We'll be using Python 3.7
       * Be sure to get the correct installer for your computing environment: 32- or 64-bit installer for either Windows, macOS or Linux.
       * Make sure you have enough disk space: For Miniconda---400 MB disk space. For Anaconda---Minimum 3 GB disk space to download and install.
