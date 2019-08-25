@@ -7,7 +7,7 @@ Welcome to the DIVA wiki!
   * https://conda.io/miniconda.html
   * Notes: 
       * We'll be using Python 3.7
-      * Be sure to get the correct installer for your computing environment: 32- or 64-bit computer. Works on Windows, macOS or Linux.
+      * Be sure to get the correct installer for your computing environment: 32- or 64-bit installer for either Windows, macOS or Linux.
       * Make sure you have enough disk space: For Miniconda---400 MB disk space. For Anaconda---Minimum 3 GB disk space to download and install.
 2. Open Anaconda Prompt terminal (same even if using Miniconda)
    * on Windows: [click Start > (begin typing "Anaconda Prompt") > Select/Click Anaconda Prompt]
