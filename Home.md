@@ -11,7 +11,8 @@ Welcome to the DIVA wiki!
       * Make sure you have enough disk space: For Miniconda---400 MB disk space. For Anaconda---Minimum 3 GB disk space to download and install.
 2. Open Anaconda Prompt terminal (same even if using Miniconda)
    * on Windows: [click Start > (begin typing "Anaconda Prompt") > Select/Click Anaconda Prompt]
-3. Make sure all your Conda packages are up to date. In the terminal (for the "base" environment), run:
-   * > `conda update conda`
+3. Make sure all your Conda packages are up to date. In the terminal, run:
+   * > `cd C:\path\to\your\anaconda_or_miniconda\directory`  (change directory to the anaconda directory)
+   * > `conda update conda`  (updates the conda packages for the "base" environment)
 4. Install the Graphical User Interface (GUI) for Conda. It's called Anaconda-Navigator:
    * > `conda install Anaconda-Navigator`
