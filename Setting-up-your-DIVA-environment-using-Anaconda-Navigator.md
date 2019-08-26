@@ -18,5 +18,5 @@
    * > `jupyter notebook --generate-config` (take note of where the configuation file gets stored)
    * Find and open the 'jupyter_notebook_config.py' in the newly generated .jupyter directory 
    * Change line ~99 to tell Jupyter to open by default in Chrome (or another compliant browser of choice) 
-      * > ~~#~~ (uncomment line ~99) `c.NotebookApp.browser = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s'` <-- replace with the path (on your computer) to your browser of choice
-      * > ~~#~~ (uncomment line ~261) `c.NotebookApp.notebook_dir = 'C:/miniconda3/MyNotebooks/'`
+      * > ~~#~~ (uncomment line ~99) `c.NotebookApp.browser = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s'`  <-- replace with the path (on your computer) to your browser of choice
+      * > ~~#~~ (uncomment line ~261) `c.NotebookApp.notebook_dir = 'C:/miniconda3/MyNotebooks/'`  <-- replace with the path (on your computer) to the top level directory for where you want JupyterLabs to be stored
