@@ -2,7 +2,7 @@
 1. Open the Anaconda-Navigator Application
    * on Windows: [click Start > (begin typing "Anaconda Navigator") > Select/Click Anaconda Navigator]
    * (Notice that you default open to the "base" environment)
-1. Create a new `environment` for Data & Information Visualization and Analysis (`DIVA`)
+1. Create a new `environment` for Data & Information Visualization and Analytics (`DIVA`)
    * Click on `Environments` (left side menu)
    * Click on `[+] Create` (bottom of Environments list pane)
    * Type `DIVA` into the Name text field
