@@ -16,7 +16,7 @@
    * > `jupyter labextension install @jupyterlab/plotly-extension`
 1. Ensure a compliant browser opens by default for JupyterLab (I use Google Chrome... it works very well)
    * > `jupyter notebook --generate-config` (take note of where the configuation file gets stored)
-   * Find and open the 'jupyter_notebook_config.py' in the newly generated .jupyter directory 
+   * Find and open the '`jupyter_notebook_config.py`' in the newly generated .jupyter directory 
    * Change line ~99 to tell Jupyter to open by default in Chrome (or another compliant browser such as Firefox) 
       * Note: if Chrome or Firefox are set as the default browser on your computer (e.g., within the browser settings), then you are already good to go, and the step below is optional.
       * > ~~#~~ (uncomment line ~99) `c.NotebookApp.browser = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s'`  <-- replace with the path (on your computer) to your browser of choice
