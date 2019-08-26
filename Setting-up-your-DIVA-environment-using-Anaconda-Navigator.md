@@ -13,7 +13,7 @@
    * On the `DIVA` environment, click the arrow [ `▶` ], then click `Open Terminal`
    * > `conda install pandas jupyterlab "nodejs<10"`
    * > `conda install plotly`
-   * > `jupyter labextension install @jupyterlab/plotly-extension`
+   * > `jupyter labextension install @jupyterlab/plotly-extension` (note: when you add new JupyterLab extensions via the terminal command prompt, you will typically need to restart JupyterLab for the extension to take effect)
 1. Ensure a compliant browser opens by default for JupyterLab (I use Google Chrome... it works very well)
    * > `jupyter notebook --generate-config` (take note of where the configuation file gets stored)
    * Find and open the '`jupyter_notebook_config.py`' in the newly generated .jupyter directory 
