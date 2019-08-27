@@ -11,7 +11,7 @@
    * Click `Create`, and let it build (takes a few minutes)
 1. Install packages for Pandas, JupyterLab, Nodejs, and plotly -- and also the JupyterLab extension for plotly
    * On the `DIVA` environment, click the arrow [ `▶` ], then click `Open Terminal`
-   * > `conda install pandas jupyterlab "nodejs<10"`
+   * > `conda install pandas jupyterlab nodejs`
    * > `conda install plotly`
    * > `jupyter labextension install @jupyterlab/plotly-extension` (note: when you add new JupyterLab extensions via the terminal command prompt, you will typically need to restart JupyterLab for the extension to take effect. Alternatively, you can use the [Extension Manager in JupyterLab](https://jupyterlab.readthedocs.io/en/stable/user/extensions.html#using-the-extension-manager), rather than the terminal prompt.)
    * Troubleshooting Figure Display Errors might be related to version numbers being updated since this page was written... check [Plotly.py GitHub](https://github.com/plotly/plotly.py#installation) for the most up-to-date version compatibility for Plotly (conda packages as well as JupyterLab extensions for in-browser interactivity).
