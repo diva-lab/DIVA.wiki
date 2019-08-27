@@ -17,7 +17,9 @@ Distilled from [this guide](https://docs.conda.io/projects/conda/en/latest/user-
 1. Deactivate this environment
       * > `conda deactivate`
 
-1. If there are any environment post-build commands (such as installing extensions for JupyterLab) put them in a simple text file named `postBuild` (no extension needed) hint: -- that's how sites like [My Binder](https://mybinder.org/) replicate your environment online when linked to from GitHub). For example, to install **all** the extensions for using the **full** power of the entire Plotly family of libraries interactively inside of a browser with JupyterLab you might have a postBuild script file with the following commands:
+1. Share the newly created `environment.yml` with others (it's easy to import if they are using Anaconda-Navigator)
+
+1. If there are any environment post-build commands (such as installing extensions for JupyterLab) put them in a simple text file named `postBuild` (no extension needed) hint: -- that's how sites like [My Binder](https://mybinder.org/) replicate your environment online when linked from GitHub). For example, to install **all** the extensions for using the **full** power of the entire Plotly family of libraries interactively inside of a browser with JupyterLab you might have a postBuild script file with the following commands:
       * > `set NODE_OPTIONS=--max-old-space-size=4096`
       * > `jupyter labextension install @jupyter-widgets/jupyterlab-manager@1.0 --no-build`
       * > `jupyter labextension install jupyterlab-plotly@1.1.0 --no-build`
