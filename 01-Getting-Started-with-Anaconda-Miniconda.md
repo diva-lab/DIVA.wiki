@@ -10,10 +10,10 @@
 1. Open Anaconda Prompt terminal (same even if using Miniconda)
    * on Windows: [click Start > (begin typing "Anaconda Prompt") > Select/Click Anaconda Prompt]
 1. Add the `conda-forge` channel, and set it to be the priority channel when searching for and installing packages 
+   * > `cd C:\path\to\your\anaconda_or_miniconda\directory`  (change directory to the anaconda directory)
    * > `conda config --add channels conda-forge`
    * > `conda config --set channel_priority strict`
 1. Make sure all your Conda packages are up to date. In the terminal, run:
-   * > `cd C:\path\to\your\anaconda_or_miniconda\directory`  (change directory to the anaconda directory)
    * > `conda update conda`  (updates the conda packages for the "base" environment)
 1. Install the Graphical User Interface (GUI) for Conda. It's called Anaconda-Navigator:
    * > `conda install Anaconda-Navigator`
