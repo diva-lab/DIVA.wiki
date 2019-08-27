@@ -6,7 +6,7 @@
    * Click on `Environments` (left side menu)
    * Click on `[+] Create` (bottom of Environments list pane)
    * Type `DIVA` into the Name text field
-   * Select (check) the box for `Python` (select the option for `3.7` version) 
+   * Select (check) the box for `Python` (select the option for version `3.7`) 
    * Select (check) the box for `R` (select `r` as the distribution, because [MRO packages are **no longer being updated** as of 2019](https://docs.anaconda.com/anaconda/user-guide/tasks/using-mro/))
    * Click `Create`, and let it build (takes a few minutes)
 1. Install packages for Pandas, JupyterLab, Nodejs, and plotly -- and also the JupyterLab extension for plotly
