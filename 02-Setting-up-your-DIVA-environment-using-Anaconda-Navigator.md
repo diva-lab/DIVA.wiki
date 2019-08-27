@@ -23,4 +23,4 @@
       * > ~~#~~ (uncomment line ~99) `c.NotebookApp.browser = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s'`  <-- replace with the path (on your computer) to your browser of choice
    * Change line ~261 to tell Jupyter what the top level directory of your JupyterLab projects will be (note: inside of J-Lab in your browser, this will restrict access for security reasons)
       * Note: JupyterLab defaults to restricting top level access to your home directory -- if that is fine for you (e.g., you plan to only ever save JupyterLab projects files in your home folder or in a sub-directory of your home folder), then the next step is optional.
-      * > ~~#~~ (uncomment line ~261) `c.NotebookApp.notebook_dir = 'C:/miniconda3/MyJupyterLabs/'`  <-- replace with the path (on your computer) to the top level directory for where you want JupyterLabs to be stored
+      * > ~~#~~ (uncomment line ~261) `c.NotebookApp.notebook_dir = 'C:/MyJupyterLabs/'`  <-- replace with the path (on your computer) to the top level directory for where you want JupyterLabs to be stored
